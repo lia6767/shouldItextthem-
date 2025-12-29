@@ -1,0 +1,51 @@
+=,<!DOCTYPE html>
+<html>
+<head>
+  <title>Should I Text Them?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #f5f5f5;
+    }
+    h1 {
+      font-size: 48px;
+      margin-bottom: 50px;
+    }
+    button {
+      font-size: 24px;
+      padding: 15px 30px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    p {
+      font-size: 32px;
+      margin-top: 50px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Should I text them?</h1>
+  <button onclick="decide()">DECIDE FOR ME</button>
+  <p id="answer"></p>
+
+  <script>
+    const answers = [
+      "Absolutely not.",
+      "Yes, but don’t double text.",
+      "Wait 24 hours.",
+      "If they wanted to, they would.",
+      "Delete their number.",
+      "Send it… but be prepared.",
+      "No. Have self-respect."
+    ];
+
+    function decide() {
+      const random = answers[Math.floor(Math.random() * answers.length)];
+      document.getElementById("answer").innerText = random;
+    }
+  </script>
+</body>
+</html>
